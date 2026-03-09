@@ -26,7 +26,7 @@ A smart web application for calculating monthly electricity bills using Artifici
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/selvaganesh19/Electricity-bill-calculator-using-ANN.git
+git clone https://github.com/pvenkatesh282675-ops/Electricity-bill-calculator-using-ANN.git
 cd Electricity-bill-calculator-using-ANN
 ```
 
@@ -131,4 +131,4 @@ Electricity-bill-calculator-using-ANN/
 This project is licensed under the **MIT** License.
 
 ---
-🔗 GitHub Repo: https://github.com/selvaganesh19/Electricity-bill-calculator-using-ANN
+🔗 GitHub Repo: https://github.com/pvenkatesh282675-ops/Electricity-bill-calculator-using-ANN
